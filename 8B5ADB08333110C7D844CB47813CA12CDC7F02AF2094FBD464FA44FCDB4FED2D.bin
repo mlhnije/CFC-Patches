@@ -1,0 +1,4190 @@
+{
+  "schemaVersion": 1,
+  "races": [
+    {
+      "source": "\"Wooden Sword\" Ryu",
+      "zh": "木刀之龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_039/R",
+        "https://en.cf-vanguard.com/cardlist/?cardno=D-TB03%2F083EN",
+        "https://cf-vanguard.com/cardlist/?cardno=D-TB03%2F039",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_049/C",
+        "https://cf-vanguard.com/cardlist/?cardno=D-TB03%2F049"
+      ]
+    },
+    {
+      "source": "72 Pillars",
+      "zh": "72柱",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_010/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_031/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_103/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_034/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_061/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_106/C"
+      ]
+    },
+    {
+      "source": "Abyss Dragon",
+      "zh": "深渊龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_012/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_016/ORR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_036/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_044/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_056/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_012/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_061/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_095/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_003/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_011/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_056/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_064/C"
+      ]
+    },
+    {
+      "source": "Adventurer",
+      "zh": "冒险者",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_018/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_042/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_041/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_024/RR"
+      ]
+    },
+    {
+      "source": "Afterglow",
+      "zh": "Afterglow",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX08/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX07/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX06/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX09/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_046/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_048/RR"
+      ]
+    },
+    {
+      "source": "Agent",
+      "zh": "特工",
+      "sources": [
+        "cfc:1.41.0/cardsData/maskedriderzeztzphysicamtransform_vlversion",
+        "cfc:1.41.0/Texture2D/7996"
+      ]
+    },
+    {
+      "source": "Aichi Icon",
+      "zh": "爱知标识",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS14/DZ-SS14_004/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS14/DZ-SS14_002/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS14/DZ-SS14_012/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS14/DZ-SS14_001/TD"
+      ]
+    },
+    {
+      "source": "Alchemix Body",
+      "zh": "魔兽合成体",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_T02/T"
+      ]
+    },
+    {
+      "source": "Alien",
+      "zh": "外星人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_028/R",
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_059/C",
+        "https://vgcard.yimieji.com/Cards/BT02/BT02_072/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_018/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_040/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_082/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_083/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_085/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_019/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_041/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_088/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_018/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_038/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_041/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_083/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_086/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_092/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_009/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_023/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_045/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_085/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_090/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_091/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_093/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_094/C"
+      ]
+    },
+    {
+      "source": "Ancient World",
+      "zh": "远古世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_041/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_042/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_124/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_123/C"
+      ]
+    },
+    {
+      "source": "Angel",
+      "zh": "天使",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_001/RRR",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_046/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_047/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_049/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_056/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_058/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_021/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_095/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_097/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_021/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_098/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_101/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_020/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_046/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_097/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_101/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_105/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_106/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_026/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_051/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_100/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_106/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_005/RRR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_027/ORR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_051/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_101/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_107/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_109/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_113/C",
+        "https://vgcard.yimieji.com/Cards/TD01/TD01_012/TD"
+      ]
+    },
+    {
+      "source": "Angelroid",
+      "zh": "神使机器人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/V-EB13/V-EB13_005/RRR"
+      ]
+    },
+    {
+      "source": "Anna Kyoyama",
+      "zh": "恐山安娜",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_040/R",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_070/C"
+      ]
+    },
+    {
+      "source": "Aquaroid",
+      "zh": "水生种",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_114/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_050/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_110/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_113/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_116/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_118/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_056/R"
+      ]
+    },
+    {
+      "source": "Arena",
+      "zh": "竞技场",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_055/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT02/DZ-BT02_054/R"
+      ]
+    },
+    {
+      "source": "Armordragon",
+      "zh": "武装骑龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_023/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_087/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_082/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_047/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_028/RR"
+      ]
+    },
+    {
+      "source": "Armorknight",
+      "zh": "装甲骑士",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_097/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_083/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_081/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_047/R"
+      ]
+    },
+    {
+      "source": "Arms",
+      "zh": "装备",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_064/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_035/R",
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_040/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_071/R",
+        "https://vgcard.yimieji.com/Cards/D-SD06/D-SD06_015/SD",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_018/RR"
+      ]
+    },
+    {
+      "source": "Asgard",
+      "zh": "阿萨神域",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_006/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_111/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_112/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_007/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_113/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_029/RR"
+      ]
+    },
+    {
+      "source": "Assistant",
+      "zh": "补佐官",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5481&version_id=8456",
+        "https://cf-vanguard.com.cn/card-details?id=5481&version_id=8686"
+      ]
+    },
+    {
+      "source": "Astral Deity",
+      "zh": "星神",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_LG20/LGRR"
+      ]
+    },
+    {
+      "source": "Astral Poet",
+      "zh": "星咏",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_15thSP09/15thSP",
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_FFR14/FFR"
+      ]
+    },
+    {
+      "source": "Astroswitch",
+      "zh": "天文开关",
+      "sources": [
+        "cfc:1.41.0/card/6589/race"
+      ]
+    },
+    {
+      "source": "AttackRide",
+      "zh": "攻击驾驭",
+      "sources": [
+        "cfc:1.41.0/card/6539/race",
+        "cfc:1.41.0/card/6540/race",
+        "cfc:1.41.0/card/6541/race"
+      ]
+    },
+    {
+      "source": "Ave Mujica",
+      "zh": "Ave Mujica",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_EX22/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_EX23/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_EX46/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_EX19/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_EX48/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_EX45/EXC"
+      ]
+    },
+    {
+      "source": "Axis",
+      "zh": "轴心国",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_042/C"
+      ]
+    },
+    {
+      "source": "Base",
+      "zh": "基地",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT06/D-BT06_087/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_073/R"
+      ]
+    },
+    {
+      "source": "Battle Aura",
+      "zh": "斗气",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_088/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_003/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_050/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_051/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_089/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_090/C"
+      ]
+    },
+    {
+      "source": "Battle Deity Robo",
+      "zh": "战神机",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_077/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_045/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_046/RR"
+      ]
+    },
+    {
+      "source": "Battleroid",
+      "zh": "战斗机器人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_008/RRR",
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_029/R",
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_054/C",
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_056/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_008/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_017/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_038/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_085/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_092/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_087/C",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1515/PR"
+      ]
+    },
+    {
+      "source": "Beast",
+      "zh": "兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_043/R"
+      ]
+    },
+    {
+      "source": "Beast Tribe",
+      "zh": "兽族",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_040/R"
+      ]
+    },
+    {
+      "source": "Bebebebe Baby",
+      "zh": "贝贝贝贝宝贝",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_091/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_018/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_090/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_019/RRR"
+      ]
+    },
+    {
+      "source": "Bioroid",
+      "zh": "植培种",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_023/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_024/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_108/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_113/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_051/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_059/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_111/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_116/C"
+      ]
+    },
+    {
+      "source": "Black Channel",
+      "zh": "Black Channel",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_057/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_061/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_065/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_011/RRR"
+      ]
+    },
+    {
+      "source": "Black Dragon",
+      "zh": "黑龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_073/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_013/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_031/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_039/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_134/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_137/C"
+      ]
+    },
+    {
+      "source": "Black Knight",
+      "zh": "黑骑士",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_068/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_041/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_066/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_122/C"
+      ]
+    },
+    {
+      "source": "Blanc Style",
+      "zh": "布兰流格斗术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5192&version_id=8121",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Blanctorche House",
+      "zh": "布兰克托什家",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5192&version_id=8121",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Blast",
+      "zh": "舞罗主疾",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS08/DZ-SS08_T01/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS08/DZ-SS08_004/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS08/DZ-SS08_008/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS08/DZ-SS08_007/TD"
+      ]
+    },
+    {
+      "source": "Blessing",
+      "zh": "福音",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_158/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_157/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_156/C"
+      ]
+    },
+    {
+      "source": "Block",
+      "zh": "防守",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_013/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_014/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_015/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_013/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX73/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX78/EXC"
+      ]
+    },
+    {
+      "source": "Blood",
+      "zh": "血族",
+      "sources": [
+        "cfc:1.41.0/card/6475/race",
+        "cfc:1.41.0/card/6627/race",
+        "cfc:1.41.0/card/6628/race"
+      ]
+    },
+    {
+      "source": "Blue Dragon",
+      "zh": "青龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_053/R"
+      ]
+    },
+    {
+      "source": "Blue Storm Armada",
+      "zh": "苍岚舰队",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_053/R"
+      ]
+    },
+    {
+      "source": "Bodyguard",
+      "zh": "保镖",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5215&version_id=8098"
+      ]
+    },
+    {
+      "source": "Bone",
+      "zh": "骨",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_032/R",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_083/T"
+      ]
+    },
+    {
+      "source": "Brave Bang Bravern!",
+      "zh": "勇气爆发 Bang Bravern",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT09/DZ-BT09_EX31/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT09/DZ-BT09_EX01/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT09/DZ-BT09_EX20/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT09/DZ-BT09_EX30/EXC"
+      ]
+    },
+    {
+      "source": "Brawler",
+      "zh": "喧哗师",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5213&version_id=8100",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Buddyfighter",
+      "zh": "搭档斗士",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_084/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_102/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_115/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_012/RRR"
+      ]
+    },
+    {
+      "source": "Calamity",
+      "zh": "灾厄",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_100/C",
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_094/C",
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_095/C",
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_098/C",
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_099/C"
+      ]
+    },
+    {
+      "source": "Cannonball",
+      "zh": "炮弹",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-LBT03/D-LBT03_108/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT03/D-LBT03_050/R",
+        "https://vgcard.yimieji.com/Cards/DZ-SS11/DZ-SS11_Re37/Re"
+      ]
+    },
+    {
+      "source": "Catch",
+      "zh": "守门",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_016/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_011/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_T01/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_011/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_016/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX84/EXC"
+      ]
+    },
+    {
+      "source": "Charge",
+      "zh": "充能",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_107/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_056/R"
+      ]
+    },
+    {
+      "source": "Chiester Sisters Imperial Guard Corps",
+      "zh": "谢丝塔姐妹兵",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5473&version_id=8694"
+      ]
+    },
+    {
+      "source": "Chimera",
+      "zh": "合成兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_071/C"
+      ]
+    },
+    {
+      "source": "Chost",
+      "zh": "幽灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-VS06/D-VS06_063/RRR"
+      ]
+    },
+    {
+      "source": "Chronicle",
+      "zh": "编年史模式",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX04/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX05/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX06/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX07/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX27/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_001/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_002/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_003/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_004/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_005/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_006/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_007/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_009/TD"
+      ]
+    },
+    {
+      "source": "Chrono Dragon",
+      "zh": "时刻龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/G-BT14/G-BT14_005/GR"
+      ]
+    },
+    {
+      "source": "Chrono Icon",
+      "zh": "刻标识",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_LG30/LGR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_LG28/LGR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_LG26/LGR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_LG31/LGR"
+      ]
+    },
+    {
+      "source": "Chronostorm",
+      "zh": "时空风暴",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX06/EXRRR"
+      ]
+    },
+    {
+      "source": "Club Activity Member",
+      "zh": "社团活动成员",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5444&version_id=8723"
+      ]
+    },
+    {
+      "source": "Codex",
+      "zh": "经文",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_128/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_127/C"
+      ]
+    },
+    {
+      "source": "Collaborator",
+      "zh": "协助者",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_125/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_078/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_022/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_021/RRR"
+      ]
+    },
+    {
+      "source": "Commando Sambo",
+      "zh": "实战桑博",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5196&version_id=8117"
+      ]
+    },
+    {
+      "source": "Confidant",
+      "zh": "COOP",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_018/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_048/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_019/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_049/RR"
+      ]
+    },
+    {
+      "source": "Construct",
+      "zh": "被造物",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_023/RR"
+      ]
+    },
+    {
+      "source": "CoroCoro Comic",
+      "zh": "CoroCoro Comic",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_CR04/CR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_CR24/CR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_CR06/CR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_CR02/CR"
+      ]
+    },
+    {
+      "source": "Cosmo",
+      "zh": "外星",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_009/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_061/C"
+      ]
+    },
+    {
+      "source": "Cosmo Dragon",
+      "zh": "宇宙龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_022/ORR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_049/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_020/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_098/C"
+      ]
+    },
+    {
+      "source": "Crimson Moon",
+      "zh": "赫月",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_055/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_104/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT17/DZ-BT17_066/R"
+      ]
+    },
+    {
+      "source": "CRYCHIC",
+      "zh": "CRYCHIC",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX14/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX19/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX39/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX13/EXC"
+      ]
+    },
+    {
+      "source": "Cryptid",
+      "zh": "幻兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_038/R"
+      ]
+    },
+    {
+      "source": "Cursed Play",
+      "zh": "咒术演出",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-LBT03/D-LBT03_031/RR",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_692/PR",
+        "https://vgcard.yimieji.com/Cards/D-LBT03/D-LBT03_051/R"
+      ]
+    },
+    {
+      "source": "Cyber Beast",
+      "zh": "电子兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_087/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_089/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_039/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_086/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_040/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_088/C"
+      ]
+    },
+    {
+      "source": "Cyber Dragon",
+      "zh": "电子龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_088/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_090/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_042/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_082/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_006/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_082/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_085/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_008/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_022/RR",
+        "https://vgcard.yimieji.com/Cards/D-SS08/D-SS08_008/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_029/RR"
+      ]
+    },
+    {
+      "source": "Cyber Fairy",
+      "zh": "电子妖精",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_091/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_040/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_089/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_044/R",
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_025/RR"
+      ]
+    },
+    {
+      "source": "Cyber Golem",
+      "zh": "电子魔像",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_007/RRR",
+        "https://vgcard.yimieji.com/Cards/D-SS02/D-SS02_005/RRR"
+      ]
+    },
+    {
+      "source": "Cyberoid",
+      "zh": "电子改造体",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_039/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_084/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_018/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_038/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_087/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_092/C"
+      ]
+    },
+    {
+      "source": "Danger World",
+      "zh": "危险世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_097/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_098/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_096/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_056/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_088/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_003/RRR"
+      ]
+    },
+    {
+      "source": "Dangerous Grandpa",
+      "zh": "危险爷爷",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_037/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_030/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_034/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_024/C"
+      ]
+    },
+    {
+      "source": "Dark Elf",
+      "zh": "暗精灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/G-BT08/G-BT08_083/C"
+      ]
+    },
+    {
+      "source": "Darkhero",
+      "zh": "暗黑英雄",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_073/R"
+      ]
+    },
+    {
+      "source": "Darkness Dragon World",
+      "zh": "暗黑龙世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_043/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_044/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_072/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_016/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_071/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_015/RRR"
+      ]
+    },
+    {
+      "source": "Death",
+      "zh": "死",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_071/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_070/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_013/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_031/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_135/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_037/RR"
+      ]
+    },
+    {
+      "source": "Deep",
+      "zh": "深渊",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_015/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_072/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_013/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_065/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_133/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_135/C"
+      ]
+    },
+    {
+      "source": "Defense",
+      "zh": "防御",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_113/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_052/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_100/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_053/R"
+      ]
+    },
+    {
+      "source": "Deity",
+      "zh": "神",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_043/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_016/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_016/RRR"
+      ]
+    },
+    {
+      "source": "Demihuman",
+      "zh": "亚人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_005/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_007/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_018/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_019/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_022/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_049/R",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_050/R",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_057/C",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_069/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX08/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX09/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX10/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX16/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX18/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX20/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX25/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX31/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX36/EXC"
+      ]
+    },
+    {
+      "source": "Demihuman Tribe",
+      "zh": "亚人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_004/RRR"
+      ]
+    },
+    {
+      "source": "Demon",
+      "zh": "恶魔",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_004/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_029/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_057/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_004/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_016/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_033/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_035/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_071/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_074/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_079/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_004/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_015/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_016/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_032/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_034/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_035/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_069/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_070/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_071/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_072/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_076/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_077/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_078/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_079/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_080/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_004/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_005/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_019/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_021/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_038/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_040/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_073/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_074/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_077/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_078/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_081/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_083/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_018/RR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_020/RR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_025/ORR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_028/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_054/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_064/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_072/C",
+        "https://vgcard.yimieji.com/Cards/EB03/EB03_008/R",
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_007/TD",
+        "https://vgcard.yimieji.com/Cards/TD06/TD06_006/TD"
+      ]
+    },
+    {
+      "source": "Demon Lord",
+      "zh": "魔王",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_013/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_044/C",
+        "https://vgcard.yimieji.com/Cards/D-TTD03/D-TTD03_006/TD"
+      ]
+    },
+    {
+      "source": "Demon Slay",
+      "zh": "斩魔",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_088/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_092/C"
+      ]
+    },
+    {
+      "source": "Demon Tribe",
+      "zh": "魔族",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_038/R",
+        "https://vgcard.yimieji.com/Cards/D-TTD03/D-TTD03_012/TD"
+      ]
+    },
+    {
+      "source": "Demon Way",
+      "zh": "鬼道",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_014/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_122/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_121/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_119/C"
+      ]
+    },
+    {
+      "source": "Destruction",
+      "zh": "破坏",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_109/C"
+      ]
+    },
+    {
+      "source": "Detective",
+      "zh": "侦探",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5545&version_id=8622"
+      ]
+    },
+    {
+      "source": "Dinodragon",
+      "zh": "恐暴龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_026/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_059/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_026/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_059/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_058/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_059/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_033/R"
+      ]
+    },
+    {
+      "source": "Disaster",
+      "zh": "灾厄军团",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_001/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_082/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_085/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_039/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_077/R"
+      ]
+    },
+    {
+      "source": "Doll",
+      "zh": "玩偶",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5480&version_id=8687"
+      ]
+    },
+    {
+      "source": "Donbrothers",
+      "zh": "咚兄弟组",
+      "sources": [
+        "cfc:1.41.0/cardsData/whatahandfulopponent",
+        "cfc:1.41.0/Texture2D/6925"
+      ]
+    },
+    {
+      "source": "Drago-Unison",
+      "zh": "共心龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT02/DZ-BT02_075/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT02/DZ-BT02_001/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT02/DZ-BT02_068/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT09/DZ-BT09_001/RRR"
+      ]
+    },
+    {
+      "source": "Dragon",
+      "zh": "龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_046/R"
+      ]
+    },
+    {
+      "source": "Dragon Ein",
+      "zh": "万龙归一",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_128/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_127/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_126/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_017/RRR"
+      ]
+    },
+    {
+      "source": "Dragon Knight",
+      "zh": "龙骑士",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_024/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_051/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_008/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_028/RR"
+      ]
+    },
+    {
+      "source": "Dragon Lord",
+      "zh": "龙领主",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_070/R"
+      ]
+    },
+    {
+      "source": "Dragon Tribe",
+      "zh": "龙族",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TTD02/D-TTD02_014/TD"
+      ]
+    },
+    {
+      "source": "Dragon World",
+      "zh": "龙族世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_084/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_053/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_023/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_087/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_090/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_091/C"
+      ]
+    },
+    {
+      "source": "Dragonman",
+      "zh": "龙人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_016/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_066/C",
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_003/TD",
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_010/TD",
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_012/TD",
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_014/TD",
+        "https://vgcard.yimieji.com/Cards/TD06/TD06_018/TD"
+      ]
+    },
+    {
+      "source": "Dragoroid",
+      "zh": "龙化种",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_001/RRR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_010/RRR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_016/RR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_033/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_036/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_047/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_053/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_090/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_102/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_105/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_106/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_111/C"
+      ]
+    },
+    {
+      "source": "Draw",
+      "zh": "抽卡",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_074/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_098/C"
+      ]
+    },
+    {
+      "source": "Dribble",
+      "zh": "进攻",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_019/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_021/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_019/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_020/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_021/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_023/TD"
+      ]
+    },
+    {
+      "source": "Dryad",
+      "zh": "树精灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_054/R",
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_089/C",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_095/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_110/C"
+      ]
+    },
+    {
+      "source": "Duel Dragon",
+      "zh": "决斗龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_096/C"
+      ]
+    },
+    {
+      "source": "Dungeon Enemy",
+      "zh": "地下城敌人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_052/R"
+      ]
+    },
+    {
+      "source": "Dungeon World",
+      "zh": "地下城世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_039/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_018/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_042/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_017/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_096/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_097/C"
+      ]
+    },
+    {
+      "source": "Earth Dragon",
+      "zh": "地龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT01/DZ-BT01_079/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT06/DZ-BT06_072/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_098/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT06/DZ-BT06_076/C"
+      ]
+    },
+    {
+      "source": "Earth Eleven",
+      "zh": "地球十一人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX30/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX29/EXC"
+      ]
+    },
+    {
+      "source": "Elemental",
+      "zh": "元素精灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT01/DZ-BT01_144/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT01/DZ-BT01_145/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT01/DZ-BT01_143/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT01/DZ-BT01_026/ORR"
+      ]
+    },
+    {
+      "source": "Elf",
+      "zh": "精灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_078/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_020/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_032/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_034/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_047/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_048/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_070/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_096/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_098/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_100/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_007/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_015/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_047/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_048/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_099/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_100/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_021/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_073/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_103/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_041/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_052/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_101/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_103/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_031/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_050/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_060/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_062/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_069/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_096/C",
+        "https://vgcard.yimieji.com/Cards/TD01/TD01_003/TD"
+      ]
+    },
+    {
+      "source": "Enhance",
+      "zh": "强化",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_123/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_078/R"
+      ]
+    },
+    {
+      "source": "Etherean",
+      "zh": "幻兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_060/C"
+      ]
+    },
+    {
+      "source": "Evil Decoy",
+      "zh": "妖魔变幻",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-VS06/D-VS06_T02/RRR",
+        "https://vgcard.yimieji.com/Cards/V-BT07/V-BT07_T01/-"
+      ]
+    },
+    {
+      "source": "Executioners",
+      "zh": "地狱",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_122/C"
+      ]
+    },
+    {
+      "source": "Fairy",
+      "zh": "妖精",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_001/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_004/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_008/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_011/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_015/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_021/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_034/R",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_035/R",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_063/C",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_064/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX15/EXRRR"
+      ]
+    },
+    {
+      "source": "Fairy Dragon",
+      "zh": "森林龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/G-TD03/G-TD03_018/TD"
+      ]
+    },
+    {
+      "source": "Fairy Tribe",
+      "zh": "妖精族",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_032/R",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_002/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_047/C",
+        "https://vgcard.yimieji.com/Cards/D-TTD02/D-TTD02_013/TD"
+      ]
+    },
+    {
+      "source": "Fantome",
+      "zh": "幻影",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_012/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_013/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_046/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_045/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_T02/T",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1673/PR"
+      ]
+    },
+    {
+      "source": "Fashion Magic Card",
+      "zh": "时尚魔法卡",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_EX24/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_EX20/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_EX22/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_EX23/EX"
+      ]
+    },
+    {
+      "source": "Fashionable Witch",
+      "zh": "时尚魔女",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_EX08/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_EX07/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_EX05/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_EX09/EX"
+      ]
+    },
+    {
+      "source": "Fate Rewinder",
+      "zh": "命运的卷回士",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_008/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_005/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_046/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_048/C"
+      ]
+    },
+    {
+      "source": "Faust VIII",
+      "zh": "法斯特VIII世",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_038/R",
+        "https://en.cf-vanguard.com/manage/en-api/cards?keyword=&per_page=60&page=136",
+        "https://en.cf-vanguard.com/cardlist/?cardno=D-TB03%2F094EN",
+        "https://cf-vanguard.com/cardlist/?cardno=D-TB03%2F047"
+      ]
+    },
+    {
+      "source": "Female Fighter",
+      "zh": "女性格斗家",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5180&version_id=8133",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Festival",
+      "zh": "祭典",
+      "sources": [
+        "cfc:1.41.0/card/6919/race"
+      ]
+    },
+    {
+      "source": "Fighter",
+      "zh": "格斗家",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5263&version_id=8049",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1",
+        "https://cf-vanguard.com.cn/card-details?id=5254&version_id=8059",
+        "https://cf-vanguard.com.cn/card-details?id=5244&version_id=8069",
+        "https://cf-vanguard.com.cn/card-details?id=5158&version_id=7855",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1089&keywords=%E7%9F%A2%E5%90%B9&page=1&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Fire Power",
+      "zh": "火力",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_097/C"
+      ]
+    },
+    {
+      "source": "Flag",
+      "zh": "旗帜",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_128/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_088/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_116/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_105/C"
+      ]
+    },
+    {
+      "source": "Flame Dragon",
+      "zh": "炎龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT02/BT02_005/RRR",
+        "https://vgcard.yimieji.com/Cards/BT02/BT02_031/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_056/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_061/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_002/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_016/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_034/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_062/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_065/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_069/C",
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_001/TD",
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_005/TD"
+      ]
+    },
+    {
+      "source": "Foodroid",
+      "zh": "食物机器人",
+      "sources": [
+        "cfc:1.41.0/card/6517/race",
+        "cfc:1.41.0/card/6525/race",
+        "cfc:1.41.0/card/6526/race"
+      ]
+    },
+    {
+      "source": "Forbidden Item",
+      "zh": "禁忌道具",
+      "sources": [
+        "cfc:1.41.0/card/6524/race"
+      ]
+    },
+    {
+      "source": "Forest Dragon",
+      "zh": "森林龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_046/RR"
+      ]
+    },
+    {
+      "source": "Former Professional Assassin",
+      "zh": "暗杀者",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5222&version_id=8091",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Fox Art",
+      "zh": "狐术",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT05/D-BT05_040/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT06/DZ-BT06_025/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_019/RR"
+      ]
+    },
+    {
+      "source": "Frieren: Beyond Journey's End",
+      "zh": "葬送的芙莉莲",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX10/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX13/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX16/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX20/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX24/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX23/EXC"
+      ]
+    },
+    {
+      "source": "Fullbottle",
+      "zh": "满装瓶罐",
+      "sources": [
+        "cfc:1.41.0/card/6518/race",
+        "cfc:1.41.0/card/6520/race",
+        "cfc:1.41.0/card/6586/race"
+      ]
+    },
+    {
+      "source": "Gacha",
+      "zh": "扭蛋",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX40/EXC"
+      ]
+    },
+    {
+      "source": "Galaxian",
+      "zh": "银河人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_891/PR",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_888/PR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS07/DZ-SS07_006/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS07/DZ-SS07_011/TD"
+      ]
+    },
+    {
+      "source": "Gaoranger",
+      "zh": "牙吠连者",
+      "sources": [
+        "cfc:1.41.0/cardsData/toprotectwithoneslife",
+        "cfc:1.41.0/Texture2D/7038"
+      ]
+    },
+    {
+      "source": "Garden",
+      "zh": "庭园",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_T03/T"
+      ]
+    },
+    {
+      "source": "Gear Beast",
+      "zh": "齿轮兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_076/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_039/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_075/C"
+      ]
+    },
+    {
+      "source": "Gear Colossus",
+      "zh": "齿轮巨兵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT05/DZ-BT05_026/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT01/DZ-BT01_089/C",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_020/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_041/R"
+      ]
+    },
+    {
+      "source": "Gear Dragon",
+      "zh": "齿轮龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_035/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_032/R"
+      ]
+    },
+    {
+      "source": "Gearoid",
+      "zh": "齿轮改造体",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_072/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_073/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_080/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_069/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_073/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_078/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_014/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_076/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_080/C"
+      ]
+    },
+    {
+      "source": "Gem",
+      "zh": "宝石",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-SS05/D-SS05_032/RR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_039/R",
+        "https://cf-vanguard.com/cardlist/?cardno=D-LBT01%2F039",
+        "https://en.cf-vanguard.com/cardlist/?cardno=D-SS05%2F013EN",
+        "https://cf-vanguard.com/cardlist/?cardno=D-SS05%2F013",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_085/C"
+      ]
+    },
+    {
+      "source": "Generic",
+      "zh": "通用",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_046/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_076/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_077/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_078/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_045/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_046/RR"
+      ]
+    },
+    {
+      "source": "Genie",
+      "zh": "魔人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_003/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_021/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_036/R",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_052/C",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_054/C"
+      ]
+    },
+    {
+      "source": "Genomegel",
+      "zh": "基因组凝胶",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_087/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_039/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_086/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_031/RR"
+      ]
+    },
+    {
+      "source": "Get",
+      "zh": "收获",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_108/C"
+      ]
+    },
+    {
+      "source": "Ghost",
+      "zh": "幽灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_067/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_073/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_076/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_009/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_061/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_110/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_111/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_113/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_114/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_115/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_117/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_010/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_052/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_053/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_054/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_110/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_053/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_109/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_115/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_057/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_115/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_007/RRR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_011/RR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_017/RR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_029/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_042/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_052/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_061/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_067/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_070/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_086/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_092/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_104/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_110/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_114/C"
+      ]
+    },
+    {
+      "source": "Giant",
+      "zh": "巨人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT02/BT02_027/R"
+      ]
+    },
+    {
+      "source": "Gillman",
+      "zh": "半鱼人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_008/TD"
+      ]
+    },
+    {
+      "source": "Glitter",
+      "zh": "煌求者",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT05/D-BT05_008/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT05/D-BT05_011/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT05/D-BT05_010/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_008/RRR"
+      ]
+    },
+    {
+      "source": "Gnome",
+      "zh": "地精灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/TD01/TD01_015/TD"
+      ]
+    },
+    {
+      "source": "Goblin",
+      "zh": "哥布林",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT16/BT16_094/C"
+      ]
+    },
+    {
+      "source": "God",
+      "zh": "神",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_005/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_016/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_018/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_029/R",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_041/C",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_043/C",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_068/C",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_002/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_028/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_072/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX32/EXC"
+      ]
+    },
+    {
+      "source": "GokaiGalleon",
+      "zh": "豪快帆船",
+      "sources": [
+        "cfc:1.41.0/card/7013/race"
+      ]
+    },
+    {
+      "source": "Gokaiger",
+      "zh": "豪快者",
+      "sources": [
+        "cfc:1.41.0/cardsData/nowherewego",
+        "cfc:1.41.0/Texture2D/7060"
+      ]
+    },
+    {
+      "source": "Golden Dragon",
+      "zh": "金龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_090/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_093/C"
+      ]
+    },
+    {
+      "source": "Golem",
+      "zh": "魔像",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_040/R",
+        "https://vgcard.yimieji.com/Cards/D-BT06/D-BT06_097/C",
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_074/C",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_064/C"
+      ]
+    },
+    {
+      "source": "Gondawara Family",
+      "zh": "权田原组",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX26/EXC"
+      ]
+    },
+    {
+      "source": "Gonzales",
+      "zh": "冈萨雷斯",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_EX08/EXC"
+      ]
+    },
+    {
+      "source": "Gran Magick",
+      "zh": "极大魔法",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT13/DZ-BT13_098/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_066/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT17/DZ-BT17_066/R"
+      ]
+    },
+    {
+      "source": "Great Court of Heaven",
+      "zh": "天界大法院",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5471&version_id=8696"
+      ]
+    },
+    {
+      "source": "Great Court of Heavens",
+      "zh": "天界大法院",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5452&version_id=8715"
+      ]
+    },
+    {
+      "source": "Green Dragon",
+      "zh": "绿龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_095/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_025/RR"
+      ]
+    },
+    {
+      "source": "Grimoire",
+      "zh": "魔导书",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX30/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX26/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX27/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX33/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX29/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX25/EXC"
+      ]
+    },
+    {
+      "source": "Gyze",
+      "zh": "基泽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/G-BT14/G-BT14_001Front/ZR",
+        "https://vgcard.yimieji.com/Cards/G-BT14/G-BT14_001Back/ZR"
+      ]
+    },
+    {
+      "source": "Hakkesshu",
+      "zh": "大蛇八杰集",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5197&version_id=8116",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Hakuo Clan",
+      "zh": "白峰会",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX07/EXRRR"
+      ]
+    },
+    {
+      "source": "Hakuren",
+      "zh": "白恋中学",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX03/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX26/EXC"
+      ]
+    },
+    {
+      "source": "Hao",
+      "zh": "叶王",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_041/R"
+      ]
+    },
+    {
+      "source": "Happy Toys",
+      "zh": "快乐玩具",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT09/DZ-BT09_048/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT09/DZ-BT09_075/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT09/DZ-BT09_081/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT09/DZ-BT09_024/RR"
+      ]
+    },
+    {
+      "source": "Heidern Style",
+      "zh": "哈迪兰流暗杀术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5268&version_id=8044",
+        "https://cf-vanguard.com.cn/card-details?id=5269&version_id=8043",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Hello, Happy World!",
+      "zh": "Hello, Happy World!",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX23/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX24/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX22/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX21/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_055/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_056/RR"
+      ]
+    },
+    {
+      "source": "Hero",
+      "zh": "英雄",
+      "sources": [
+        "cfc:1.41.0/cardsData/geniusphysicistmaskedriderbuild",
+        "cfc:1.41.0/Texture2D/6448",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_060/R"
+      ]
+    },
+    {
+      "source": "Hero World",
+      "zh": "英雄世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_073/R"
+      ]
+    },
+    {
+      "source": "High Beast",
+      "zh": "高等兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_003/RRR",
+        "https://vgcard.yimieji.com/Cards/BT02/BT02_040/R",
+        "https://vgcard.yimieji.com/Cards/BT02/BT02_080/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_057/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_010/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_051/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_009/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_050/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_106/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_111/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_115/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_117/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_118/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_024/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_025/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_111/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_112/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_114/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_117/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_053/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_055/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_058/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_104/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_112/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_113/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_117/C",
+        "https://vgcard.yimieji.com/Cards/TD01/TD01_016/TD",
+        "https://vgcard.yimieji.com/Cards/TD05/TD05_012/TD"
+      ]
+    },
+    {
+      "source": "High-Level Assistant",
+      "zh": "上级辅佐官",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5471&version_id=8696"
+      ]
+    },
+    {
+      "source": "Hitting Attack",
+      "zh": "打击绝技",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX14/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX17/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX11/EX"
+      ]
+    },
+    {
+      "source": "Hizoku Assassin",
+      "zh": "飞贼",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5201&version_id=8112"
+      ]
+    },
+    {
+      "source": "Hojo Family",
+      "zh": "北条家",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5445&version_id=8722"
+      ]
+    },
+    {
+      "source": "Hokuyou Gakuen",
+      "zh": "北阳学园",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX02/EXRRR"
+      ]
+    },
+    {
+      "source": "hololive",
+      "zh": "hololive",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_EX02/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_EX03/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_EX04/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_EX05/EX"
+      ]
+    },
+    {
+      "source": "Holy Knight",
+      "zh": "圣骑士",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_015/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_025/ORR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_027/R",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_028/R",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_012/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_051/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX02/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX27/EXC"
+      ]
+    },
+    {
+      "source": "Horohoro",
+      "zh": "霍洛霍洛",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_074/C",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_037/R",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_073/C"
+      ]
+    },
+    {
+      "source": "Horse",
+      "zh": "马",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_030/R"
+      ]
+    },
+    {
+      "source": "Human",
+      "zh": "人类",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_014/RR",
+        "https://vgcard.yimieji.com/Cards/BT02/BT02_029/R",
+        "https://vgcard.yimieji.com/Cards/BT02/BT02_062/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_035/R",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_039/R",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_086/C",
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_095/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_002/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_003/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_006/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_007/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_008/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_027/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_028/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_030/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_033/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_045/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_046/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_058/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_060/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_062/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_069/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_075/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_076/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_077/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_078/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_079/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_099/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_101/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_102/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_103/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_104/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_105/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_003/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_006/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_011/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_013/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_014/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_017/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_022/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_029/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_030/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_034/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_044/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_058/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_062/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_063/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_065/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_070/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_072/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_075/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_077/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_080/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_083/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_087/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_090/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_091/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_096/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_097/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_102/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_103/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_002/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_007/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_008/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_012/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_013/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_017/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_022/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_026/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_027/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_028/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_029/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_033/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_039/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_044/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_045/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_057/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_060/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_063/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_064/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_065/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_074/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_075/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_084/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_089/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_091/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_095/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_096/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_098/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_099/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_100/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_102/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_104/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_006/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_010/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_012/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_017/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_020/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_025/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_027/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_031/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_032/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_037/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_043/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_049/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_050/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_054/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_063/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_068/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_070/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_079/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_086/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_088/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_089/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_095/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_097/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_099/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_102/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_105/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_004/RRR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_009/RRR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_012/RR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_014/RR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_023/ORR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_030/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_039/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_063/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_071/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_074/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_076/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_078/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_080/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_085/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_087/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_093/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_094/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_100/C",
+        "https://vgcard.yimieji.com/Cards/D-SD05/D-SD05_011/SD",
+        "https://vgcard.yimieji.com/Cards/D-SD05/D-SD05_014/SD",
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_EX01/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-LBT03/DZ-LBT03_057/R",
+        "https://vgcard.yimieji.com/Cards/EB03/EB03_015/R",
+        "https://vgcard.yimieji.com/Cards/TD01/TD01_002/TD",
+        "https://vgcard.yimieji.com/Cards/TD01/TD01_005/TD",
+        "https://vgcard.yimieji.com/Cards/TD01/TD01_007/TD",
+        "https://vgcard.yimieji.com/Cards/TD01/TD01_011/TD",
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_004/TD",
+        "https://vgcard.yimieji.com/Cards/TD05/TD05_001/TD",
+        "https://vgcard.yimieji.com/Cards/TD05/TD05_003/TD",
+        "https://vgcard.yimieji.com/Cards/TD05/TD05_007/TD",
+        "https://vgcard.yimieji.com/Cards/TD05/TD05_014/TD",
+        "https://vgcard.yimieji.com/Cards/TD06/TD06_012/TD"
+      ]
+    },
+    {
+      "source": "Hundred Demons",
+      "zh": "百鬼",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_097/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_037/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_014/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_051/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_052/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_098/C"
+      ]
+    },
+    {
+      "source": "Hydragrum",
+      "zh": "汞螅郁蛇",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_024/RR"
+      ]
+    },
+    {
+      "source": "Impact",
+      "zh": "必杀技",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_061/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_055/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_054/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_069/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_051/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_073/R"
+      ]
+    },
+    {
+      "source": "Inazuma Japan",
+      "zh": "闪电日本",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX04/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX27/EXC"
+      ]
+    },
+    {
+      "source": "Inquisitor of Heresy",
+      "zh": "异端审问官",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5452&version_id=8715"
+      ]
+    },
+    {
+      "source": "Insect",
+      "zh": "昆虫",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_112/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_112/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_116/C"
+      ]
+    },
+    {
+      "source": "Instinct",
+      "zh": "本能",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5166&version_id=8147"
+      ]
+    },
+    {
+      "source": "Investigation Team",
+      "zh": "自称特别搜查队",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_110/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_109/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_108/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_011/RRR"
+      ]
+    },
+    {
+      "source": "Irie Clinic",
+      "zh": "入江诊疗所",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5463&version_id=8704"
+      ]
+    },
+    {
+      "source": "Irie Institute",
+      "zh": "入江机关",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5492&version_id=8675"
+      ]
+    },
+    {
+      "source": "Item",
+      "zh": "道具",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_044/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_068/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_028/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_029/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_075/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_088/C"
+      ]
+    },
+    {
+      "source": "Japanese Blade",
+      "zh": "日本刀",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_068/R"
+      ]
+    },
+    {
+      "source": "Jeanne",
+      "zh": "贞德",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB04/D-TB04_012/RRR"
+      ]
+    },
+    {
+      "source": "Jiang Si",
+      "zh": "僵尸",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_054/C",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_062/C"
+      ]
+    },
+    {
+      "source": "Joco",
+      "zh": "巧克力爱情",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_079/C"
+      ]
+    },
+    {
+      "source": "Judo",
+      "zh": "柔道",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5156&version_id=7857"
+      ]
+    },
+    {
+      "source": "Kagura Style",
+      "zh": "神乐流古武术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5190&version_id=8123"
+      ]
+    },
+    {
+      "source": "Kai Icon",
+      "zh": "櫂标识",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS15/DZ-SS15_008/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS15/DZ-SS15_001/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS15/DZ-SS15_002/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS15/DZ-SS15_003/TD"
+      ]
+    },
+    {
+      "source": "Karnoffel",
+      "zh": "Karnöffel",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5222&version_id=8091",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Katana World",
+      "zh": "刀刃世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_064/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_115/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_065/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_040/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_014/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_122/C"
+      ]
+    },
+    {
+      "source": "Kazama Family",
+      "zh": "风间组",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX16/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX09/EXC"
+      ]
+    },
+    {
+      "source": "Kenpo Style",
+      "zh": "我流拳法",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5176&version_id=8137"
+      ]
+    },
+    {
+      "source": "Knight",
+      "zh": "骑士",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_039/RR"
+      ]
+    },
+    {
+      "source": "Koppoken",
+      "zh": "骨法",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5195&version_id=8118"
+      ]
+    },
+    {
+      "source": "Kraken",
+      "zh": "海怪",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/PR/PR_0022/PR"
+      ]
+    },
+    {
+      "source": "Kusanagi Style",
+      "zh": "草薙流古武术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5266&version_id=8046"
+      ]
+    },
+    {
+      "source": "Kyo Kusanagi Style",
+      "zh": "(自称)草薙流古武术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5158&version_id=7855",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1089&keywords=%E7%9F%A2%E5%90%B9&page=1&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Kyokugenryu Karate",
+      "zh": "极限流空手道",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5180&version_id=8133",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Legend World",
+      "zh": "传奇世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_125/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_071/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_107/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_103/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_109/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_111/C"
+      ]
+    },
+    {
+      "source": "Light Fist Technique",
+      "zh": "光拳术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5192&version_id=8121",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Lunarite",
+      "zh": "月天仪",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_080/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_053/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT10/DZ-BT10_054/R",
+        "https://vgcard.yimieji.com/Cards/DZ-SS23/DZ-SS23_018/RRR"
+      ]
+    },
+    {
+      "source": "Lyserg",
+      "zh": "瑞瑟格",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB04/D-TB04_026/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_078/C"
+      ]
+    },
+    {
+      "source": "Machine",
+      "zh": "机械",
+      "sources": [
+        "cfc:1.41.0/cardsData/powerdizer",
+        "cfc:1.41.0/Texture2D/6584"
+      ]
+    },
+    {
+      "source": "Maebara Family",
+      "zh": "前原家",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5483&version_id=8684"
+      ]
+    },
+    {
+      "source": "Magazine",
+      "zh": "杂志",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_659/PR",
+        "https://vgcard.yimieji.com/Cards/D-LBT03/D-LBT03_030/RR"
+      ]
+    },
+    {
+      "source": "Magic Power",
+      "zh": "魔力",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_046/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_059/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_111/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_110/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_011/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_060/R"
+      ]
+    },
+    {
+      "source": "Magic World",
+      "zh": "魔法世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_102/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_010/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_109/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_113/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_059/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_061/R"
+      ]
+    },
+    {
+      "source": "Magick",
+      "zh": "魔法",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_116/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_115/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_114/C"
+      ]
+    },
+    {
+      "source": "Majima Family",
+      "zh": "真岛组",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX04/EXRRR"
+      ]
+    },
+    {
+      "source": "Man",
+      "zh": "人类",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_064/C",
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_062/C",
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_057/C",
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_059/C"
+      ]
+    },
+    {
+      "source": "Marco",
+      "zh": "马尔科",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB04/D-TB04_040/R"
+      ]
+    },
+    {
+      "source": "Martial Arts",
+      "zh": "武术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5263&version_id=8049",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1",
+        "https://cf-vanguard.com.cn/card-details?id=5254&version_id=8059",
+        "https://cf-vanguard.com.cn/card-details?id=5244&version_id=8069",
+        "https://cf-vanguard.com.cn/card-details?id=5173&version_id=8140"
+      ]
+    },
+    {
+      "source": "Mask of Domination",
+      "zh": "支配之假面",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/V-BT11/V-BT11_T01/-"
+      ]
+    },
+    {
+      "source": "Mathroid",
+      "zh": "数算种",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1675/PR",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1682/PR",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1683/PR",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1681/PR"
+      ]
+    },
+    {
+      "source": "Mercenary",
+      "zh": "佣兵",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5172&version_id=8141"
+      ]
+    },
+    {
+      "source": "Mermaid",
+      "zh": "人鱼",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_024/ORR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_049/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_077/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_083/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_088/C",
+        "https://vgcard.yimieji.com/Cards/D-LTD01/D-LTD01_001/TD",
+        "https://vgcard.yimieji.com/Cards/D-LTD01/D-LTD01_002/TD",
+        "https://vgcard.yimieji.com/Cards/D-LTD01/D-LTD01_003/TD",
+        "https://vgcard.yimieji.com/Cards/D-LTD01/D-LTD01_004/TD"
+      ]
+    },
+    {
+      "source": "Messiah",
+      "zh": "救世主",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT06/DZ-BT06_EX07/EXRRR",
+        "https://vgcard.yimieji.com/Cards/D-SS04/D-SS04_007/C",
+        "https://vgcard.yimieji.com/Cards/D-SS04/D-SS04_003/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT06/DZ-BT06_EX20/EXC"
+      ]
+    },
+    {
+      "source": "Meteorite",
+      "zh": "陨石",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_094/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_048/R",
+        "https://en.cf-vanguard.com/cardlist/?cardno=D-BT04%2F048EN",
+        "https://cf-vanguard.com/cardlist/?cardno=D-BT04%2F048",
+        "https://en.cf-vanguard.com/cardlist/?cardno=D-BT12%2F027EN",
+        "https://cf-vanguard.com/cardlist/?cardno=D-BT12%2F027"
+      ]
+    },
+    {
+      "source": "Metropolitan Police Department",
+      "zh": "警视厅",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5460&version_id=8707"
+      ]
+    },
+    {
+      "source": "Mirror Monster",
+      "zh": "镜怪兽",
+      "sources": [
+        "cfc:1.41.0/card/6514/race",
+        "cfc:1.41.0/card/6519/race",
+        "cfc:1.41.0/card/6521/race"
+      ]
+    },
+    {
+      "source": "Modified Human",
+      "zh": "改造人",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5178&version_id=8135",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Moonkeeper",
+      "zh": "守月人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_121/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_119/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_007/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_117/C"
+      ]
+    },
+    {
+      "source": "Morfonica",
+      "zh": "Morfonica",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_EX04/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_EX05/EXRRR",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX05/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_EX06/EXRRR",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX36/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_EX28/EXC"
+      ]
+    },
+    {
+      "source": "Muay Thai",
+      "zh": "泰拳",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5227&version_id=8086"
+      ]
+    },
+    {
+      "source": "Mugendai Mewtype",
+      "zh": "梦限大MewType",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT10/DZ-BT10_EX46/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT10/DZ-BT10_EX49/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT10/DZ-BT10_EX47/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT10/DZ-BT10_EX48/EX"
+      ]
+    },
+    {
+      "source": "Mushi",
+      "zh": "甲虫",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX04/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX07/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX08/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX02/EX"
+      ]
+    },
+    {
+      "source": "Music",
+      "zh": "乐曲",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX36/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_EX28/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_EX27/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_EX31/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX39/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX40/EXC"
+      ]
+    },
+    {
+      "source": "MyGO!!!!!",
+      "zh": "MyGO!!!!!",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX17/EXRRR",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX12/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX40/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX11/EXRRR",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_EX41/EXC",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_913/PR"
+      ]
+    },
+    {
+      "source": "Mythisch",
+      "zh": "幻真兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_116/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_012/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_009/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_008/RRR"
+      ]
+    },
+    {
+      "source": "Nagumohara High",
+      "zh": "南云原中学",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX11/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX12/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX14/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX15/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX16/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX17/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX18/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX19/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX20/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX21/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_001/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_002/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_003/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_004/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_005/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_006/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_007/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_008/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_009/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_010/TD"
+      ]
+    },
+    {
+      "source": "Native",
+      "zh": "原虫",
+      "sources": [
+        "cfc:1.41.0/cardsData/maskedriderdarkkabutoriderkick",
+        "cfc:1.41.0/Texture2D/6625"
+      ]
+    },
+    {
+      "source": "Nature Dragon",
+      "zh": "自然龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_025/ORR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_052/R"
+      ]
+    },
+    {
+      "source": "Navigator",
+      "zh": "导航员",
+      "sources": [
+        "cfc:1.41.0/card/7058/race"
+      ]
+    },
+    {
+      "source": "Ninja",
+      "zh": "忍者",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_064/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_037/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_039/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_036/RR"
+      ]
+    },
+    {
+      "source": "Ninja Arts",
+      "zh": "忍法",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_065/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_040/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_015/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_067/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_118/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_117/C"
+      ]
+    },
+    {
+      "source": "Nishikiyama Family",
+      "zh": "锦山组",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX02/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX23/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX21/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX33/EXC"
+      ]
+    },
+    {
+      "source": "Noble",
+      "zh": "贵族",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_014/RR"
+      ]
+    },
+    {
+      "source": "Occult",
+      "zh": "幻妖",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_031/R",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_045/C",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_069/C",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_016/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_037/R",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_042/R",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_045/R",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_052/C"
+      ]
+    },
+    {
+      "source": "Ogre",
+      "zh": "食人魔",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT02/BT02_023/R",
+        "https://vgcard.yimieji.com/Cards/EB03/EB03_016/C",
+        "https://vgcard.yimieji.com/Cards/EB03/EB03_018/C",
+        "https://vgcard.yimieji.com/Cards/PR/PR_0034/PR",
+        "https://vgcard.yimieji.com/Cards/PR/PR_0050/PR"
+      ]
+    },
+    {
+      "source": "Olympus",
+      "zh": "奥林匹亚",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_055/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_028/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_106/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_105/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_115/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_058/R"
+      ]
+    },
+    {
+      "source": "Omi Alliance",
+      "zh": "近江连合",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX27/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX06/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX28/EXC"
+      ]
+    },
+    {
+      "source": "Oni",
+      "zh": "鬼",
+      "sources": [
+        "cfc:1.41.0/card/6882/race"
+      ]
+    },
+    {
+      "source": "Origami",
+      "zh": "折神",
+      "sources": [
+        "cfc:1.41.0/card/6908/race"
+      ]
+    },
+    {
+      "source": "Orochi",
+      "zh": "大蛇",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5183&version_id=8130"
+      ]
+    },
+    {
+      "source": "Orochi Power",
+      "zh": "大蛇之力",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5271&version_id=8041"
+      ]
+    },
+    {
+      "source": "Outei Tsukinomiya",
+      "zh": "王帝月之宫中学",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX31/EXC"
+      ]
+    },
+    {
+      "source": "Oversized Dekka-kun",
+      "zh": "大杉大同学",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_101/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_079/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_072/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_068/C"
+      ]
+    },
+    {
+      "source": "Oyashiro-sama",
+      "zh": "御社神大人",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5457&version_id=8710",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=&keywords=%E5%BE%A1%E7%A4%BE%E7%A5%9E%E5%A4%A7%E4%BA%BA%20%E7%BE%BD%E5%85%A5&keywords_type=&card_type=&card_level=&card_trigger=&card_nation=&power_min=&power_max=&sort=0&card_rarity=&filter_ability=&filter_parallel=&page=1&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "P1",
+      "zh": "女神异闻录",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_001/RRR"
+      ]
+    },
+    {
+      "source": "P2",
+      "zh": "女神异闻录2",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_002/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_003/RRR"
+      ]
+    },
+    {
+      "source": "P3",
+      "zh": "女神异闻录3",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_089/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_090/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_087/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_088/C"
+      ]
+    },
+    {
+      "source": "P4",
+      "zh": "女神异闻录4",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_110/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_109/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_108/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_011/RRR"
+      ]
+    },
+    {
+      "source": "P5",
+      "zh": "女神异闻录5",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_123/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_122/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_121/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_017/RRR"
+      ]
+    },
+    {
+      "source": "P5X",
+      "zh": "女神异闻录：夜幕魅影",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_023/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_084/R"
+      ]
+    },
+    {
+      "source": "Parade of Hundred Demons",
+      "zh": "百鬼夜行",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_018/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_045/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_130/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_019/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_074/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_075/R"
+      ]
+    },
+    {
+      "source": "Pastel Palettes",
+      "zh": "Pastel＊Palettes",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX11/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX13/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX15/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX12/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_050/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_051/RR"
+      ]
+    },
+    {
+      "source": "Pastel*Palettes",
+      "zh": "Pastel＊Palettes",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_050/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_051/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_049/RR",
+        "https://vgcard.yimieji.com/Cards/V-TB01/V-TB01_038/C"
+      ]
+    },
+    {
+      "source": "Perfunctory<3",
+      "zh": "随便啦♥",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5178&version_id=8135",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Persona",
+      "zh": "人格面具",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_T33/T",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_T34/T",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_T35/T",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_T36/T",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_T39/T",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_T40/T"
+      ]
+    },
+    {
+      "source": "Personal Style",
+      "zh": "我流",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5269&version_id=8043",
+        "https://cf-vanguard.com.cn/card-details?id=5268&version_id=8044",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1",
+        "https://cf-vanguard.com.cn/card-details?id=5213&version_id=8100",
+        "https://cf-vanguard.com.cn/card-details?id=5197&version_id=8116",
+        "https://cf-vanguard.com.cn/card-details?id=5235&version_id=8078"
+      ]
+    },
+    {
+      "source": "Phantom Thieves",
+      "zh": "怪盗团",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_023/RRR"
+      ]
+    },
+    {
+      "source": "Phantom Thieves of Hearts",
+      "zh": "心之怪盗团",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_123/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_122/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_121/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_017/RRR"
+      ]
+    },
+    {
+      "source": "Pinching Attack",
+      "zh": "剪杀绝技",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX15/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX18/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX12/EX"
+      ]
+    },
+    {
+      "source": "Plant",
+      "zh": "植物",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_T01/T",
+        "https://vgcard.yimieji.com/Cards/D-BT05/D-BT05_T02/T",
+        "https://vgcard.yimieji.com/Cards/DZ-BT10/DZ-BT10_T01/T",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_516/PR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT11/DZ-BT11_EX34/EXC"
+      ]
+    },
+    {
+      "source": "Plasma Dragon",
+      "zh": "流电龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_013/ORR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_031/R"
+      ]
+    },
+    {
+      "source": "Pole-staff Techniques",
+      "zh": "棒术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5215&version_id=8098"
+      ]
+    },
+    {
+      "source": "Police",
+      "zh": "警察",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX20/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX05/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX03/EXRRR"
+      ]
+    },
+    {
+      "source": "Poppin'Party",
+      "zh": "Poppin'Party",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT02/DZ-BT02_EX05/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-BT02/DZ-BT02_EX01/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX03/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX04/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_045/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_043/RR"
+      ]
+    },
+    {
+      "source": "Poseidon",
+      "zh": "波塞冬",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_037/R",
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_026/RR",
+        "https://en.cf-vanguard.com/cardlist/?cardno=D-TB02%2F037EN",
+        "https://cf-vanguard.com/cardlist/?cardno=D-TB05%2F037",
+        "https://en.cf-vanguard.com/cardlist/?cardno=D-TB02%2F026EN",
+        "https://cf-vanguard.com/cardlist/?cardno=D-TB05%2F026"
+      ]
+    },
+    {
+      "source": "Power Animal",
+      "zh": "威力兽",
+      "sources": [
+        "cfc:1.41.0/card/7029/race"
+      ]
+    },
+    {
+      "source": "Poyaneko",
+      "zh": "悠闲猫",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_EX17/EXC"
+      ]
+    },
+    {
+      "source": "Prayer Dragon",
+      "zh": "祈装龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_061/C",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_003/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_019/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT13/D-BT13_037/R"
+      ]
+    },
+    {
+      "source": "Preternatural Curse Combat",
+      "zh": "魔哭冥斩拳·咒怨抖劲",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5201&version_id=8112"
+      ]
+    },
+    {
+      "source": "Prison",
+      "zh": "监狱",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-SD05/D-SD05_015/SD"
+      ]
+    },
+    {
+      "source": "Prisoner",
+      "zh": "堕狱囚",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT17/DZ-BT17_019/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT17/DZ-BT17_054/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT17/DZ-BT17_088/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT17/DZ-BT17_084/C"
+      ]
+    },
+    {
+      "source": "Product",
+      "zh": "产品",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT01/DZ-BT01_062/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_058/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_057/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_033/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_047/R",
+        "https://vgcard.yimieji.com/Cards/D-BT07/D-BT07_073/C"
+      ]
+    },
+    {
+      "source": "Pure Violence",
+      "zh": "暴力",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5270&version_id=8042"
+      ]
+    },
+    {
+      "source": "Quintuplet",
+      "zh": "五胞胎",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_EX19/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_EX27/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_EX25/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_EX10/EXRRR",
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_EX14/EXC",
+        "https://vgcard.yimieji.com/Cards/D-BT12/D-BT12_EX30/EXC"
+      ]
+    },
+    {
+      "source": "Raimon Junior High",
+      "zh": "雷门中学",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX01/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX05/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX06/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX09/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_001/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_002/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_005/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_006/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_007/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_009/TD"
+      ]
+    },
+    {
+      "source": "RAISE A SUILEN",
+      "zh": "RAISE A SUILEN",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX35/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX31/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX32/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX33/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_061/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_063/RR"
+      ]
+    },
+    {
+      "source": "Ranger Key",
+      "zh": "连者钥匙",
+      "sources": [
+        "cfc:1.41.0/cardsData/rangerkeygokaiger",
+        "cfc:1.41.0/Texture2D/6934"
+      ]
+    },
+    {
+      "source": "Recovery",
+      "zh": "回复",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_098/C"
+      ]
+    },
+    {
+      "source": "Ren Icon",
+      "zh": "莲标识",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_092/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_090/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_034/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_012/RRR"
+      ]
+    },
+    {
+      "source": "Research",
+      "zh": "研究",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT05/D-BT05_028/RR",
+        "https://vgcard.yimieji.com/Cards/D-SS11/D-SS11_106/R",
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_025/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT08/D-BT08_045/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT06/DZ-BT06_034/RR"
+      ]
+    },
+    {
+      "source": "Robot",
+      "zh": "机械",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_053/C"
+      ]
+    },
+    {
+      "source": "Roro",
+      "zh": "RoRo",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_EX13/EXC"
+      ]
+    },
+    {
+      "source": "Roselia",
+      "zh": "Roselia",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX19/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX18/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX20/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT10/D-BT10_EX17/EX",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_053/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP01/DZ-TBP01_052/RR"
+      ]
+    },
+    {
+      "source": "Royal Beast",
+      "zh": "皇辉兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-PV01/D-PV01_081/C"
+      ]
+    },
+    {
+      "source": "Rune",
+      "zh": "符文",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_111/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_112/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_007/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_113/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_114/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_110/C"
+      ]
+    },
+    {
+      "source": "Ryu's Buddy",
+      "zh": "龙的同伴",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_050/C"
+      ]
+    },
+    {
+      "source": "Ryugu Family",
+      "zh": "龙宫家",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5484&version_id=8683"
+      ]
+    },
+    {
+      "source": "S.E.E.S.",
+      "zh": "S.E.E.S.",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_089/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_090/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_087/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_088/C"
+      ]
+    },
+    {
+      "source": "Salamander",
+      "zh": "火精灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_087/C"
+      ]
+    },
+    {
+      "source": "Samurai",
+      "zh": "武士",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_011/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_017/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_023/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_035/R",
+        "https://vgcard.yimieji.com/Cards/D-TB02/D-TB02_061/C",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_003/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_006/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_017/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_023/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_027/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_062/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT12/DZ-BT12_EX05/EXRRR"
+      ]
+    },
+    {
+      "source": "Sclashjelly",
+      "zh": "挤压果冻",
+      "sources": [
+        "cfc:1.41.0/card/6588/race"
+      ]
+    },
+    {
+      "source": "Secret Organization \"Tokyo\"",
+      "zh": "秘密结社《东京》",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5443&version_id=8724"
+      ]
+    },
+    {
+      "source": "Seishou Gakuen",
+      "zh": "星章学园",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX07/EXRRR"
+      ]
+    },
+    {
+      "source": "Servant",
+      "zh": "使用人",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5476&version_id=8691"
+      ]
+    },
+    {
+      "source": "Seven Sisters of Purgatory",
+      "zh": "炼狱七姐妹",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5507&version_id=8660"
+      ]
+    },
+    {
+      "source": "Shadow Army",
+      "zh": "夜影兵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_T01/-",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_T02/T"
+      ]
+    },
+    {
+      "source": "Shadow Dragon",
+      "zh": "影龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT01/BT01_069/C"
+      ]
+    },
+    {
+      "source": "Shaman",
+      "zh": "通灵人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_029/R",
+        "https://vgcard.yimieji.com/Cards/D-TB04/D-TB04_064/C",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_048/C",
+        "https://vgcard.yimieji.com/Cards/D-TB04/D-TB04_007/RRR"
+      ]
+    },
+    {
+      "source": "Shinemon Icon",
+      "zh": "新右卫门标识",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_LG36/LGR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_LG37/LGR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_LG38/LGR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_LG34/LGR"
+      ]
+    },
+    {
+      "source": "Shinkenger",
+      "zh": "真剑者",
+      "sources": [
+        "cfc:1.41.0/cardsData/letteringdefend",
+        "cfc:1.41.0/Texture2D/6895"
+      ]
+    },
+    {
+      "source": "Shiranui-ryuu Ninjutsu",
+      "zh": "不知火流忍术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5237&version_id=8076"
+      ]
+    },
+    {
+      "source": "Shoot",
+      "zh": "射门",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_018/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_020/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX35/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_018/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS18/DZ-SS18_022/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX39/EXRRR"
+      ]
+    },
+    {
+      "source": "Silva",
+      "zh": "席巴",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_075/C"
+      ]
+    },
+    {
+      "source": "Skeleton",
+      "zh": "骨骸",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_003/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_050/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_015/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_029/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_110/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_114/C"
+      ]
+    },
+    {
+      "source": "Skyride",
+      "zh": "天骑",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS04/DZ-SS04_021/RRR"
+      ]
+    },
+    {
+      "source": "Smash",
+      "zh": "猛击者",
+      "sources": [
+        "cfc:1.41.0/card/6602/race",
+        "cfc:1.41.0/card/6659/race",
+        "cfc:1.41.0/card/6670/race"
+      ]
+    },
+    {
+      "source": "Smithy",
+      "zh": "锻冶场",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-SS11/D-SS11_054/RR"
+      ]
+    },
+    {
+      "source": "Social Link",
+      "zh": "社群",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_012/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_013/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_014/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_039/RR"
+      ]
+    },
+    {
+      "source": "Song",
+      "zh": "歌曲",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_120/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_057/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_056/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_022/RR"
+      ]
+    },
+    {
+      "source": "Sorcerer",
+      "zh": "魔术师",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5464&version_id=8703"
+      ]
+    },
+    {
+      "source": "Sound System",
+      "zh": "乐装",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_096/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_095/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT16/DZ-BT16_054/R",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1157&page=1&limit=50&contain_nation=1",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1157&page=4&limit=50&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Space Dragon",
+      "zh": "空间龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_019/ORR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_041/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_042/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_084/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_005/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT06/D-BT06_047/R"
+      ]
+    },
+    {
+      "source": "Spell",
+      "zh": "魔法",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_040/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_109/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_053/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_046/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_076/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_113/C"
+      ]
+    },
+    {
+      "source": "Spirit",
+      "zh": "灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB04/D-TB04_059/C",
+        "https://vgcard.yimieji.com/Cards/D-TTD04/D-TTD04_013/TD",
+        "https://vgcard.yimieji.com/Cards/D-TB04/D-TB04_054/C",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_034/R"
+      ]
+    },
+    {
+      "source": "Staff",
+      "zh": "杖",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_110/C"
+      ]
+    },
+    {
+      "source": "Star",
+      "zh": "星",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_055/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_028/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_018/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_106/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_109/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_061/R"
+      ]
+    },
+    {
+      "source": "Story",
+      "zh": "故事模式",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX01/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX02/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX09/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX11/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX12/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX14/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX15/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX16/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX17/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX18/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX19/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX20/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX21/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_001/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_002/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_003/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_004/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_005/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_006/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_007/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_008/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_009/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_010/TD"
+      ]
+    },
+    {
+      "source": "Strategy",
+      "zh": "作战",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_123/C",
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_079/C",
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_080/C",
+        "https://vgcard.yimieji.com/Cards/D-BT09/D-BT09_048/R"
+      ]
+    },
+    {
+      "source": "Succubus",
+      "zh": "女魅魔",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_014/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_EX11/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_EX12/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_EX14/EXC",
+        "https://vgcard.yimieji.com/Cards/EB03/EB03_009/R"
+      ]
+    },
+    {
+      "source": "Summon",
+      "zh": "召唤",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_027/RR"
+      ]
+    },
+    {
+      "source": "Super Sentai",
+      "zh": "超级战队",
+      "sources": [
+        "cfc:1.41.0/cardsData/supersentai_vlversion",
+        "cfc:1.41.0/Texture2D/8024"
+      ]
+    },
+    {
+      "source": "Sylph",
+      "zh": "风精灵",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/TD05/TD05_017/TD"
+      ]
+    },
+    {
+      "source": "Tactic",
+      "zh": "战术",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-SS17/DZ-SS17_012/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-BT15/DZ-BT15_EX33/EXRRR"
+      ]
+    },
+    {
+      "source": "Talisman",
+      "zh": "护身符",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_001/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_002/RRR"
+      ]
+    },
+    {
+      "source": "Tamao Tamamura",
+      "zh": "玉村玉绪",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_076/C"
+      ]
+    },
+    {
+      "source": "Tao En",
+      "zh": "道圆",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_077/C"
+      ]
+    },
+    {
+      "source": "Tao Jun",
+      "zh": "道润",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_071/C",
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_072/C",
+        "https://en.cf-vanguard.com/cardlist/?cardno=D-TB03%2F160EN",
+        "https://cf-vanguard.com/cardlist/?cardno=D-TB03%2F071",
+        "https://cf-vanguard.com/cardlist/?cardno=D-TB03%2F072"
+      ]
+    },
+    {
+      "source": "Tao Ren",
+      "zh": "道莲",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB03/D-TB03_036/R"
+      ]
+    },
+    {
+      "source": "Tear Dragon",
+      "zh": "泪龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_109/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_108/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_009/RRR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_023/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_052/R",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_014/RRR"
+      ]
+    },
+    {
+      "source": "Thor",
+      "zh": "托尔",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_035/R",
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_024/RR"
+      ]
+    },
+    {
+      "source": "Three Great Families",
+      "zh": "御三家",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5444&version_id=8723"
+      ]
+    },
+    {
+      "source": "Throwing Attack",
+      "zh": "摔投绝技",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX13/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX16/EX",
+        "https://vgcard.yimieji.com/Cards/D-BT11/D-BT11_EX19/EX"
+      ]
+    },
+    {
+      "source": "Thunder Dragon",
+      "zh": "雷龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_038/R",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_062/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_066/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_061/C",
+        "https://vgcard.yimieji.com/Cards/TD06/TD06_007/TD"
+      ]
+    },
+    {
+      "source": "Tiding",
+      "zh": "奏声",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_090/R",
+        "https://vgcard.yimieji.com/Cards/DZ-BT07/DZ-BT07_091/R"
+      ]
+    },
+    {
+      "source": "Tojo Clan",
+      "zh": "东城会",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX02/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX08/EXRRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX37/EXC",
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX04/EXRRR"
+      ]
+    },
+    {
+      "source": "Touken Danshi - Naginata",
+      "zh": "刀剑男士-薙刀",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_011/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_016/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_081/C",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_040/R"
+      ]
+    },
+    {
+      "source": "Touken Danshi - Ootachi",
+      "zh": "刀剑男士-大太刀",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_015/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_017/RR",
+        "https://vgcard.yimieji.com/Cards/D-TTD01/D-TTD01_005/TD",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_059/C"
+      ]
+    },
+    {
+      "source": "Touken Danshi - Tachi",
+      "zh": "刀剑男士-太刀",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_059/C",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_022/RR",
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_080/C",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_066/C"
+      ]
+    },
+    {
+      "source": "Touken Danshi - Tantou",
+      "zh": "刀剑男士-短刀",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_060/C",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_051/R",
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_056/C",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_077/C"
+      ]
+    },
+    {
+      "source": "Touken Danshi - Tsurugi",
+      "zh": "刀剑男士-剑",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_040/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB02/DZ-TB02_055/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB02/DZ-TB02_038/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB02/DZ-TB02_037/RR"
+      ]
+    },
+    {
+      "source": "Touken Danshi - Uchigatana",
+      "zh": "刀剑男士-打刀",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_084/C",
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_076/C",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_044/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB02/DZ-TB02_142/C"
+      ]
+    },
+    {
+      "source": "Touken Danshi - Wakizashi",
+      "zh": "刀剑男士-胁差",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_089/C",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_081/C",
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_042/R",
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_051/C"
+      ]
+    },
+    {
+      "source": "Touken Danshi - Yari",
+      "zh": "刀剑男士-枪",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB01/D-TB01_036/R",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_060/C",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_062/C",
+        "https://vgcard.yimieji.com/Cards/D-TB07/D-TB07_061/C"
+      ]
+    },
+    {
+      "source": "Toy Hangar",
+      "zh": "玩具收纳仓",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT16/DZ-BT16_T02/T",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1157&page=1&limit=50&contain_nation=1",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1157&page=3&limit=50&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Trap",
+      "zh": "陷阱",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_096/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_099/C"
+      ]
+    },
+    {
+      "source": "Trick",
+      "zh": "戏法",
+      "sources": [
+        "https://cf-vanguard.com/todays-card/archive/",
+        "https://cf-vanguard.com/wordpress/wp-content/images/todays-card/vgd_today1217_doko15_mi41c596v.png"
+      ]
+    },
+    {
+      "source": "Tyrant",
+      "zh": "暴君",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_040/RR"
+      ]
+    },
+    {
+      "source": "Ultimate Skill",
+      "zh": "必杀技",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT02/DZ-BT02_077/C",
+        "https://vgcard.yimieji.com/Cards/DZ-SS07/DZ-SS07_019/TD"
+      ]
+    },
+    {
+      "source": "Universe",
+      "zh": "宇宙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_047/R",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_054/C",
+        "https://vgcard.yimieji.com/Cards/D-TB06/D-TB06_055/C"
+      ]
+    },
+    {
+      "source": "Unknown",
+      "zh": "不明",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5183&version_id=8130",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Ushiromiya Family",
+      "zh": "右代宫家",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5447&version_id=8720"
+      ]
+    },
+    {
+      "source": "Valkyrie",
+      "zh": "女武神",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_003/RRR",
+        "https://vgcard.yimieji.com/Cards/D-TTD05/D-TTD05_004/TD",
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_028/R",
+        "https://vgcard.yimieji.com/Cards/D-TTD05/D-TTD05_008/TD"
+      ]
+    },
+    {
+      "source": "Vampire",
+      "zh": "吸血鬼",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_075/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_008/RRR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_035/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_079/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_098/C"
+      ]
+    },
+    {
+      "source": "Veil",
+      "zh": "帷幕",
+      "sources": [
+        "https://cf-vanguard.com/todays-card/archive/",
+        "https://cf-vanguard.com/wordpress/wp-content/images/todays-card/vgd_today1217_doko16_mi41c596v.png"
+      ]
+    },
+    {
+      "source": "Velvet Room Attendant",
+      "zh": "天鹅绒房间的住民",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_059/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_016/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_024/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-TBP02/DZ-TBP02_083/R"
+      ]
+    },
+    {
+      "source": "Vision",
+      "zh": "幻焰",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/V-BT08/V-BT08_T01/-",
+        "https://vgcard.yimieji.com/Cards/V-EB07/V-EB07_T01/-"
+      ]
+    },
+    {
+      "source": "Warbeast",
+      "zh": "兽人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_003/RRR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_006/RRR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_026/ORR",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_038/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_040/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_043/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_044/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_045/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_048/R",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_058/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_059/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_065/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_073/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_081/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_084/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_089/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_099/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_103/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_108/C",
+        "https://vgcard.yimieji.com/Cards/D-LBT01/D-LBT01_112/C",
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_002/TD"
+      ]
+    },
+    {
+      "source": "Water",
+      "zh": "水",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_076/R"
+      ]
+    },
+    {
+      "source": "Weapon",
+      "zh": "武器",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_044/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_068/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_028/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_029/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_075/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_088/C"
+      ]
+    },
+    {
+      "source": "Whip Handling",
+      "zh": "操鞭术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5203&version_id=8110"
+      ]
+    },
+    {
+      "source": "Wild Dragon",
+      "zh": "野性龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-LBT01/DZ-LBT01_025/RR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_035/RR",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_013/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT08/DZ-BT08_013/RRR"
+      ]
+    },
+    {
+      "source": "Wind Dragon",
+      "zh": "风龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT03/DZ-BT03_086/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT04/DZ-BT04_067/C",
+        "https://vgcard.yimieji.com/Cards/DZ-BT01/DZ-BT01_001/RRR",
+        "https://vgcard.yimieji.com/Cards/DZ-BT06/DZ-BT06_046/R"
+      ]
+    },
+    {
+      "source": "Winged Dragon",
+      "zh": "翼龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/TD02/TD02_006/TD"
+      ]
+    },
+    {
+      "source": "Witch",
+      "zh": "魔女",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5458&version_id=8709",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=&keywords=%E6%97%A0%E9%99%90%E4%BA%A6%E9%BB%84%E9%87%91%E4%B9%8B%E9%AD%94%E5%A5%B3%20%E8%B4%9D%E9%98%BF%E6%9C%B5%E8%8E%89%E5%88%87&keywords_type=&card_type=&card_level=&card_trigger=&card_nation=&power_min=&power_max=&sort=0&card_rarity=&filter_ability=&filter_parallel=&page=1&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Wizard",
+      "zh": "魔术师",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_100/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_032/RR"
+      ]
+    },
+    {
+      "source": "Workeroid",
+      "zh": "作业机器人",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_066/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_074/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_086/C",
+        "https://vgcard.yimieji.com/Cards/D-BT04/D-BT04_046/R",
+        "https://vgcard.yimieji.com/Cards/EB03/EB03_001/RRR"
+      ]
+    },
+    {
+      "source": "World",
+      "zh": "世界",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_094/C",
+        "https://vgcard.yimieji.com/Cards/D-BT03/D-BT03_043/R",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1221/PR",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_043/R",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_094/C"
+      ]
+    },
+    {
+      "source": "Worm",
+      "zh": "异虫",
+      "sources": [
+        "cfc:1.41.0/card/6604/race",
+        "cfc:1.41.0/card/6668/race",
+        "cfc:1.41.0/card/6676/race"
+      ]
+    },
+    {
+      "source": "Wydar Sarkal",
+      "zh": "英雄之敌",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_125/C",
+        "https://vgcard.yimieji.com/Cards/DZ-TB01/DZ-TB01_071/R",
+        "https://vgcard.yimieji.com/Cards/DZ-TB03/DZ-TB03_043/RR"
+      ]
+    },
+    {
+      "source": "Yagami Clan",
+      "zh": "八神一族",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5182&version_id=8131"
+      ]
+    },
+    {
+      "source": "Yagami Style",
+      "zh": "八神流古武术",
+      "sources": [
+        "https://cf-vanguard.com.cn/card-details?id=5267&version_id=8045",
+        "https://api.cf-vanguard.com.cn/api/card/list?pack_id=1090&page=14&limit=20&contain_nation=1"
+      ]
+    },
+    {
+      "source": "Yakuza",
+      "zh": "人中之龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/DZ-BT14/DZ-BT14_EX43/EXC"
+      ]
+    },
+    {
+      "source": "Yoh Asakura",
+      "zh": "麻仓叶",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TTD04/D-TTD04_015/TD"
+      ]
+    },
+    {
+      "source": "Yumenokessho",
+      "zh": "梦的结唱",
+      "sources": [
+        "https://en.cf-vanguard.com/cardlist/?cardno=D-PR%2F413EN",
+        "https://en.cf-vanguard.com/manage/en-api/cards?keyword=&per_page=60&page=99"
+      ]
+    },
+    {
+      "source": "Zecter",
+      "zh": "昆虫仪",
+      "sources": [
+        "cfc:1.41.0/card/6522/race",
+        "cfc:1.41.0/card/6523/race",
+        "cfc:1.41.0/card/6528/race"
+      ]
+    },
+    {
+      "source": "Zeroth Dragon",
+      "zh": "零点龙",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/G-BT14/G-BT14_SR06/SCR"
+      ]
+    },
+    {
+      "source": "Zeus",
+      "zh": "宙斯",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_036/R",
+        "https://vgcard.yimieji.com/Cards/D-TB05/D-TB05_025/RR"
+      ]
+    },
+    {
+      "source": "Zodiac",
+      "zh": "黄道",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1692/PR",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1738/PR",
+        "https://vgcard.yimieji.com/Cards/D-PR/D-PR_1839/PR"
+      ]
+    },
+    {
+      "source": "Zodiac Time Beast",
+      "zh": "十二支刻兽",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/D-SS03/D-SS03_004/TD",
+        "https://vgcard.yimieji.com/Cards/DZ-SS16/DZ-SS16_15thSP08/15thSP"
+      ]
+    },
+    {
+      "source": "Zodiarts",
+      "zh": "星徒",
+      "sources": [
+        "cfc:1.41.0/card/6580/race",
+        "cfc:1.41.0/card/6582/race",
+        "cfc:1.41.0/card/6599/race"
+      ]
+    },
+    {
+      "source": "Zombie",
+      "zh": "僵尸",
+      "sources": [
+        "https://vgcard.yimieji.com/Cards/BT06/BT06_074/C",
+        "https://vgcard.yimieji.com/Cards/D-BT01/D-BT01_116/C",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_051/R",
+        "https://vgcard.yimieji.com/Cards/D-BT02/D-BT02_109/C"
+      ]
+    }
+  ]
+}

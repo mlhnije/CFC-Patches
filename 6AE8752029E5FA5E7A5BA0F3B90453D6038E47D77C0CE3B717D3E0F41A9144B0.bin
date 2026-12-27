@@ -1,0 +1,12 @@
+{
+  "id": "cards",
+  "version": "0.2.12-preview",
+  "gameVersion": "1.41.0",
+  "cardsFileVersion": 316,
+  "status": "preview",
+  "dependsOn": "program",
+  "translatedCards": 15922,
+  "raceTerms": 412,
+  "mappingKey": "index+id+name+effectSha256",
+  "note": "适配卡库 316。高阶标准赛 15,637 条共享记录和 6 个程序标记。保留个人译文优先级及赛制变体。"
+}
