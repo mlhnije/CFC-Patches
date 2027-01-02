@@ -1,0 +1,12 @@
+{
+  "id": "cards",
+  "version": "0.2.13-preview",
+  "gameVersion": "1.41.0",
+  "cardsFileVersion": 317,
+  "status": "preview",
+  "dependsOn": "program",
+  "translatedCards": 15928,
+  "raceTerms": 412,
+  "mappingKey": "index+id+name+effectSha256",
+  "note": "适配卡库 317，新增 VL-BT01 六张 RR 的中文名称与效果。"
+}
